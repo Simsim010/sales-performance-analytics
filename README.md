@@ -1,5 +1,7 @@
 # 📊 Sales Performance Analytics
 
+[🚀 Live Demo – Streamlit Dashboard](https://sales-performance-analytics-s.streamlit.app/)
+
 An interactive sales analytics and business intelligence dashboard built with **Python, Pandas, Matplotlib, Seaborn, and Streamlit**.
 
 The project analyzes sales performance, profitability, customer behavior, regional performance, product categories, and the impact of discounts on profitability using the Superstore dataset.
@@ -159,7 +161,7 @@ The project includes an interactive Streamlit dashboard with:
 Clone the repository:
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/Simsim010/sales-performance-analytics.git
 ```
 
 Navigate to the project:
